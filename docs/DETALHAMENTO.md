@@ -38,6 +38,6 @@
 - Tabela de eficiência com IA (estimativa tradicional x tempo real).
 
 ## Limites do Free Edition — como respeitar
-- Volume Olist (~50 MB) cabe folgado; compute serverless pequeno.
+- Volume Olist (~120 MB em CSV) cabe folgado; compute serverless pequeno.
 - Sem clusters grandes, sem jobs contínuos: Workflow agendado 1x/dia ou manual.
 - Delta + Unity Catalog nos recursos gratuitos disponíveis.
