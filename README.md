@@ -1,2 +1,45 @@
-# databricks-lakehouse-olist
-Meu projeto de lakehouse no Databricks: pegando os dados crus da Olist e levando de Bronze pra Silver e Gold, prontos pra BI.
+# Databricks Lakehouse: Olist
+
+Pipeline de dados no Databricks que leva os dados transacionais da Olist de
+Bronze para Silver e Gold, prontos para BI.
+
+O projeto recria, com dados públicos, o padrão de uma migração de integrações
+SQL Server para GCP que fiz profissionalmente. Não contém dados nem código do
+empregador.
+
+## Arquitetura
+
+```mermaid
+flowchart LR
+    A[9 CSVs Olist] --> L[Volume landing]
+    L --> B[Bronze<br/>cru + metadados]
+    B --> S[Silver<br/>tipado e validado]
+    S --> Q[Quarentena<br/>inválidos + motivo]
+    S --> G[Gold<br/>modelo dimensional]
+    G --> D[Dashboard SQL]
+```
+
+Tecnologias: PySpark, Delta Lake e Unity Catalog, no Databricks Free Edition.
+
+## Status
+
+- [ ] **1. Ambiente** (em andamento): Unity Catalog, Git Folders e fonte de dados
+- [ ] **2. Bronze**: ingestão incremental para Delta
+- [ ] **3. Silver**: tipagem, deduplicação, data contract e quarentena
+- [ ] **4. Gold**: modelo dimensional e reconciliação origem x destino
+- [ ] **5. Produção**: Workflow agendado, testes e CI
+
+## Como reproduzir
+
+1. Baixe os dados: `python scripts/baixar_olist.py`
+2. No Databricks, conecte este repositório como Git Folder.
+3. Execute `notebooks/00_setup.sql` para criar catálogo, schemas e volume.
+
+Testes locais: `python -m unittest discover tests`
+
+## Documentação
+
+- [Planejamento](docs/PLANEJAMENTO.md)
+- [Detalhamento das camadas](docs/DETALHAMENTO.md)
+- [Fonte de dados](docs/fonte-dados.md)
+- [Registro de tempo](docs/registro-tempo.md): estimativa tradicional x tempo real, usando IA como ferramenta de apoio
