@@ -35,7 +35,8 @@
 - Linhas por camada e por tabela; % em quarentena e motivos.
 - Reconciliação Bronze x Silver x Gold (contagens e somas de receita).
 - Antes/depois de exemplos reais de sujeira corrigida.
-- Tabela de eficiência com IA (estimativa tradicional x tempo real).
+- Tabela de eficiência (estimativa tradicional x tempo real, com IA como
+  ferramenta de apoio).
 
 ## Limites do Free Edition — como respeitar
 - Volume Olist (~120 MB em CSV) cabe folgado; compute serverless pequeno.

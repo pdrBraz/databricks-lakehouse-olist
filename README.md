@@ -42,4 +42,4 @@ Testes locais: `python -m unittest discover tests`
 - [Planejamento](docs/PLANEJAMENTO.md)
 - [Detalhamento das camadas](docs/DETALHAMENTO.md)
 - [Fonte de dados](docs/fonte-dados.md)
-- [Registro de tempo](docs/registro-tempo.md): estimativa tradicional x tempo real com IA
+- [Registro de tempo](docs/registro-tempo.md): estimativa tradicional x tempo real, usando IA como ferramenta de apoio

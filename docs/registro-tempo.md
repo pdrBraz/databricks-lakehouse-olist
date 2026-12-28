@@ -1,6 +1,6 @@
 # Registro de tempo por etapa
 
-| Etapa | Estimativa tradicional | Tempo real com IA | O que a IA fez | O que eu revisei/decidi |
+| Etapa | Estimativa tradicional | Tempo real | Onde usei IA como ferramenta | O que eu revisei/decidi |
 |---|---|---|---|---|
 | 1. Ambiente (em andamento) | 1 dia | a preencher | Estrutura do repo, setup do Unity Catalog, script de download com testes, documentação da fonte | a preencher |
 | 2. Bronze | 2-3 dias |  |  |  |
