@@ -1,0 +1,16 @@
+# Dados: nunca versionar (ver docs/fonte-dados.md)
+data/
+*.csv
+*.zip
+
+# Segredos
+.env
+.databrickscfg
+kaggle.json
+
+# Python / Databricks
+__pycache__/
+.venv/
+.pytest_cache/
+.databricks/
+.DS_Store
