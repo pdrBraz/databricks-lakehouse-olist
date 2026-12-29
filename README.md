@@ -24,7 +24,7 @@ Tecnologias: PySpark, Delta Lake e Unity Catalog, no Databricks Free Edition.
 ## Status
 
 - [x] **1. Ambiente**: Unity Catalog, Git Folders e fonte de dados
-- [ ] **2. Bronze** (em andamento): ingestão incremental para Delta
+- [x] **2. Bronze**: ingestão incremental para Delta
 - [ ] **3. Silver**: tipagem, deduplicação, data contract e quarentena
 - [ ] **4. Gold**: modelo dimensional e reconciliação origem x destino
 - [ ] **5. Produção**: Workflow agendado, testes e CI
