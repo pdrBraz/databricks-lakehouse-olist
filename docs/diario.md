@@ -20,9 +20,9 @@ diferença.
 **O que vi:** os 1.550.922 registros chegaram completos, e rodar de novo não
 duplicou nenhuma linha.
 
-## Etapa 3: Silver (em andamento)
+## Etapa 3: Silver
 
-**O que fiz até agora:** medi a qualidade da Bronze antes de definir as regras e
+**O que fiz:** medi a qualidade da Bronze antes de definir as regras e
 criei o notebook que tipa, valida e grava as tabelas com `MERGE`. Linhas que não dão
 para usar vão para a quarentena, com o motivo. As estranhas, mas úteis, ficam na
 Silver com um alerta.
