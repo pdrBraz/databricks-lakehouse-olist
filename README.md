@@ -24,7 +24,7 @@ Tecnologias: PySpark, Delta Lake e Unity Catalog, no Databricks Free Edition.
 ## Status
 
 - [x] **1. Ambiente**: Unity Catalog, Git Folders e fonte de dados
-- [ ] **2. Bronze**: ingestão incremental para Delta
+- [x] **2. Bronze**: ingestão incremental para Delta
 - [ ] **3. Silver**: tipagem, deduplicação, data contract e quarentena
 - [ ] **4. Gold**: modelo dimensional e reconciliação origem x destino
 - [ ] **5. Produção**: Workflow agendado, testes e CI
@@ -34,6 +34,8 @@ Tecnologias: PySpark, Delta Lake e Unity Catalog, no Databricks Free Edition.
 1. Baixe os dados: `python scripts/baixar_olist.py`
 2. No Databricks, conecte este repositório como Git Folder.
 3. Execute `notebooks/00_setup.sql` para criar catálogo, schemas e volume.
+4. Envie os CSVs ao volume `landing`, uma pasta por tabela ([como enviar](docs/fonte-dados.md#envio-ao-volume)).
+5. Execute `notebooks/01_bronze.py` para carregar e reconciliar as 9 tabelas Bronze.
 
 Testes locais: `python -m unittest discover tests`
 
