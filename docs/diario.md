@@ -44,7 +44,8 @@ aconteceu, e tirá-los deixaria a receita incompleta.
 ## Etapa 4: Gold
 
 **O que fiz:** criei a tabela de vendas (`fato_vendas`), as dimensões de cliente,
-produto, vendedor, tempo e localização, e resumos por mês, categoria e UF.
+produto, vendedor, tempo e localização, e resumos por mês, categoria e UF. Sobre os
+resumos, montei um dashboard de vendas, entregas e avaliações.
 
 **O que decidi:** pedidos cancelados e indisponíveis ficam na fato, marcados, mas
 fora da receita. A receita válida é de R$ 13.494.400,74.

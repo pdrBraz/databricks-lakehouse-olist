@@ -38,6 +38,7 @@ Tecnologias: PySpark, Delta Lake e Unity Catalog, no Databricks Free Edition.
 5. Execute `notebooks/01_bronze.py` para carregar e reconciliar as 9 tabelas Bronze.
 6. Execute `notebooks/02_silver.py` para tipar, validar e separar a quarentena.
 7. Execute `notebooks/03_gold.sql` para criar o modelo dimensional e os resumos.
+8. Em **Dashboards**, importe `dashboards/vendas_olist.lvdash.json` e escolha um SQL Warehouse.
 
 Testes locais: `python -m unittest discover tests`
 
