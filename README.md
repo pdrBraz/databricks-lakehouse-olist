@@ -26,7 +26,7 @@ Tecnologias: PySpark, Delta Lake e Unity Catalog, no Databricks Free Edition.
 - [x] **1. Ambiente**: Unity Catalog, Git Folders e fonte de dados
 - [x] **2. Bronze**: ingestão incremental para Delta
 - [x] **3. Silver**: tipagem, deduplicação, data contract e quarentena
-- [ ] **4. Gold**: modelo dimensional e reconciliação origem x destino
+- [ ] **4. Gold** (em andamento): modelo dimensional e reconciliação origem x destino
 - [ ] **5. Produção**: Workflow agendado, testes e CI
 
 ## Como reproduzir
@@ -37,6 +37,7 @@ Tecnologias: PySpark, Delta Lake e Unity Catalog, no Databricks Free Edition.
 4. Envie os CSVs ao volume `landing`, uma pasta por tabela ([como enviar](docs/fonte-dados.md#envio-ao-volume)).
 5. Execute `notebooks/01_bronze.py` para carregar e reconciliar as 9 tabelas Bronze.
 6. Execute `notebooks/02_silver.py` para tipar, validar e separar a quarentena.
+7. Execute `notebooks/03_gold.sql` para criar o modelo dimensional e os resumos.
 
 Testes locais: `python -m unittest discover tests`
 
