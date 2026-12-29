@@ -22,7 +22,13 @@ duplicou nenhuma linha.
 
 ## Etapa 3: Silver (em andamento)
 
-**O que fiz até agora:** medi a qualidade da Bronze antes de definir as regras.
+**O que fiz até agora:** medi a qualidade da Bronze antes de definir as regras e
+criei o notebook que tipa, valida e grava as tabelas com `MERGE`. Linhas que não dão
+para usar vão para a quarentena, com o motivo. As estranhas, mas úteis, ficam na
+Silver com um alerta.
+
+**O que decidi:** manter os pedidos com datas incoerentes, com alerta. A venda
+aconteceu, e tirá-los deixaria a receita incompleta.
 
 **O que vi:**
 
@@ -33,6 +39,7 @@ duplicou nenhuma linha.
 - 166 pedidos têm postagem antes da compra, e 23 têm entrega antes da postagem.
 - 610 produtos estão sem categoria, e 2 categorias estão sem tradução.
 - Em 260 pedidos, a soma dos itens não bate com o valor pago.
+- As somas de preço, frete e pagamentos da Silver são iguais às da origem.
 
 ## O que aprendi
 
