@@ -37,3 +37,25 @@ base para a reconciliação origem x destino:
 | olist_products_dataset | 32.951 | 32.951 |
 | olist_sellers_dataset | 3.095 | 3.095 |
 | product_category_name_translation | 71 | 71 |
+
+## Envio ao volume
+
+Cada arquivo vai para a pasta da sua tabela em `/Volumes/portfolio/bronze/landing`:
+
+| Arquivo | Pasta |
+|---|---|
+| olist_customers_dataset.csv | `customers` |
+| olist_geolocation_dataset.csv | `geolocation` |
+| olist_order_items_dataset.csv | `order_items` |
+| olist_order_payments_dataset.csv | `order_payments` |
+| olist_order_reviews_dataset.csv | `order_reviews` |
+| olist_orders_dataset.csv | `orders` |
+| olist_products_dataset.csv | `products` |
+| olist_sellers_dataset.csv | `sellers` |
+| product_category_name_translation.csv | `category_translation` |
+
+Com as pastas montadas localmente em `landing/`, a Databricks CLI envia tudo:
+
+```bash
+databricks fs cp -r landing dbfs:/Volumes/portfolio/bronze/landing
+```
