@@ -41,6 +41,25 @@ aconteceu, e tirá-los deixaria a receita incompleta.
 - Em 260 pedidos, a soma dos itens não bate com o valor pago.
 - As somas de preço, frete e pagamentos da Silver são iguais às da origem.
 
+## Etapa 4: Gold
+
+**O que fiz:** criei a tabela de vendas (`fato_vendas`), as dimensões de cliente,
+produto, vendedor, tempo e localização, e resumos por mês, categoria e UF. Sobre os
+resumos, montei um dashboard de vendas, entregas e avaliações.
+
+**O que decidi:** pedidos cancelados e indisponíveis ficam na fato, marcados, mas
+fora da receita. A receita válida é de R$ 13.494.400,74.
+
+**O que vi:**
+
+- Itens, preço e frete são iguais na Bronze, na Silver e na Gold.
+- O valor pago é R$ 165.318,88 maior que o dos itens com frete. Quase tudo vem de
+  pedidos sem itens, a maioria indisponível ou cancelada.
+- Novembro de 2017 foi o mês de maior receita, com R$ 1.003.862,14.
+- São Paulo recebe em 8,7 dias, em média, e Roraima em 29,3.
+- Março de 2018 teve 19% de entregas atrasadas e a menor nota média entre os meses
+  completos (3,76).
+
 ## O que aprendi
 
 - **Registro não é o mesmo que linha.** Sem `multiLine`, as avaliações teriam
