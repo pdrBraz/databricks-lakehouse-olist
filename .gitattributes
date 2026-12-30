@@ -1,0 +1,2 @@
+# O GitHub não conta SQL na barra de linguagens por padrão
+*.sql linguist-detectable=true
